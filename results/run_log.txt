@@ -1,0 +1,68 @@
+
+=== DSJC500-5: n=500 |E|=62624 components=1 |V_LCC|=500 |E_LCC|=62624 Delta=286 k_avg=250.496 LB=1
+  DFS heuristic                |P|=    2  singletons=   1 longest= 499  time=0.0096s  [verified]
+  Greedy Extension heuristic   |P|=    2  singletons=   1 longest= 499  time=0.0065s  [verified]
+  Modified Dijkstra heuristic  |P|=    1  singletons=   0 longest= 500  time=0.0085s  [verified]
+  Custom heuristic             |P|=    1  singletons=   0 longest= 500  time=0.0138s  [verified]
+  ablation: H3 single sweep=2, H4 construction only=1, H4 with 100x budget=1
+  sensitivity DFS heuristic                min=1 mean=2.0 max=2
+  sensitivity Greedy Extension heuristic   min=1 mean=1.7 max=2
+  sensitivity Modified Dijkstra heuristic  min=1 mean=1.0 max=1
+  sensitivity Custom heuristic             min=1 mean=1.0 max=1
+
+=== Euroroad: n=1174 |E|=1417 components=26 |V_LCC|=1039 |E_LCC|=1305 Delta=10 k_avg=2.512 LB=86
+  DFS heuristic                |P|=  241  singletons=  83 longest=  58  time=0.0004s  [verified]
+  Greedy Extension heuristic   |P|=  214  singletons=  75 longest=  63  time=0.0004s  [verified]
+  Modified Dijkstra heuristic  |P|=  216  singletons=  96 longest= 296  time=0.0016s  [verified]
+  Custom heuristic             |P|=  133  singletons=   9 longest=  31  time=0.0572s  [verified]
+  ablation: H3 single sweep=238, H4 construction only=137, H4 with 100x budget=133
+  sensitivity DFS heuristic                min=233 mean=238.1 max=244
+  sensitivity Greedy Extension heuristic   min=209 mean=213.8 max=220
+  sensitivity Modified Dijkstra heuristic  min=210 mean=216.1 max=222
+  sensitivity Custom heuristic             min=133 mean=133.0 max=133
+
+=== inf-power: n=4941 |E|=6594 components=1 |V_LCC|=4941 |E_LCC|=6594 Delta=19 k_avg=2.669 LB=855
+  DFS heuristic                |P|= 1814  singletons= 876 longest=  37  time=0.0010s  [verified]
+  Greedy Extension heuristic   |P|= 1497  singletons= 732 longest=  43  time=0.0011s  [verified]
+  Modified Dijkstra heuristic  |P|= 1637  singletons=1029 longest= 892  time=0.0036s  [verified]
+  Custom heuristic             |P|= 1089  singletons= 265 longest=  51  time=0.1762s  [verified]
+  ablation: H3 single sweep=1808, H4 construction only=1120, H4 with 100x budget=1089
+  sensitivity DFS heuristic                min=1810 mean=1819.6 max=1831
+  sensitivity Greedy Extension heuristic   min=1483 mean=1504.6 max=1514
+  sensitivity Modified Dijkstra heuristic  min=1620 mean=1637.5 max=1647
+  sensitivity Custom heuristic             min=1089 mean=1089.1 max=1090
+
+=== geo600_A: n=600 |E|=1463 components=13 |V_LCC|=546 |E_LCC|=1375 Delta=12 k_avg=5.037 LB=11
+  DFS heuristic                |P|=   88  singletons=  25 longest=  33  time=0.0002s  [verified]
+  Greedy Extension heuristic   |P|=   71  singletons=  24 longest=  48  time=0.0002s  [verified]
+  Modified Dijkstra heuristic  |P|=   84  singletons=  34 longest= 154  time=0.0004s  [verified]
+  Custom heuristic             |P|=   16  singletons=   0 longest=  86  time=0.0067s  [verified]
+  ablation: H3 single sweep=95, H4 construction only=31, H4 with 100x budget=16
+  sensitivity DFS heuristic                min=83 mean=86.5 max=91
+  sensitivity Greedy Extension heuristic   min=66 mean=71.3 max=75
+  sensitivity Modified Dijkstra heuristic  min=80 mean=83.3 max=87
+  sensitivity Custom heuristic             min=16 mean=16.0 max=16
+
+=== geo600_B: n=600 |E|=1561 components=16 |V_LCC|=524 |E_LCC|=1419 Delta=13 k_avg=5.416 LB=9
+  DFS heuristic                |P|=   83  singletons=  30 longest=  59  time=0.0001s  [verified]
+  Greedy Extension heuristic   |P|=   71  singletons=  19 longest=  51  time=0.0001s  [verified]
+  Modified Dijkstra heuristic  |P|=   78  singletons=  42 longest= 226  time=0.0003s  [verified]
+  Custom heuristic             |P|=   14  singletons=   0 longest= 118  time=0.0054s  [verified]
+  ablation: H3 single sweep=90, H4 construction only=26, H4 with 100x budget=13
+  sensitivity DFS heuristic                min=82 mean=86.1 max=89
+  sensitivity Greedy Extension heuristic   min=68 mean=70.2 max=72
+  sensitivity Modified Dijkstra heuristic  min=72 mean=77.5 max=82
+  sensitivity Custom heuristic             min=13 mean=13.7 max=14
+
+=== geo600_C: n=600 |E|=1348 components=31 |V_LCC|=430 |E_LCC|=1065 Delta=11 k_avg=4.953 LB=9
+  DFS heuristic                |P|=   67  singletons=  18 longest=  42  time=0.0001s  [verified]
+  Greedy Extension heuristic   |P|=   55  singletons=  12 longest=  49  time=0.0001s  [verified]
+  Modified Dijkstra heuristic  |P|=   66  singletons=  32 longest= 166  time=0.0002s  [verified]
+  Custom heuristic             |P|=   15  singletons=   0 longest=  71  time=0.0100s  [verified]
+  ablation: H3 single sweep=74, H4 construction only=24, H4 with 100x budget=15
+  sensitivity DFS heuristic                min=66 mean=68.5 max=70
+  sensitivity Greedy Extension heuristic   min=50 mean=55.5 max=59
+  sensitivity Modified Dijkstra heuristic  min=60 mean=67.2 max=71
+  sensitivity Custom heuristic             min=15 mean=15.0 max=15
+
+Wrote results/tables.md, results.csv, graphs.csv, sensitivity.csv

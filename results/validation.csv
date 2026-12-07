@@ -1,0 +1,6 @@
+method,graphs,seed,valid,optimal,excess
+DFS heuristic,500,7,500,285,283
+Greedy Extension heuristic,500,7,500,415,100
+Modified Dijkstra heuristic,500,7,500,373,161
+Custom heuristic,500,7,500,500,0
+lower bound,500,7,500,495,5

@@ -1,0 +1,5 @@
+java.version=21.0.12.1
+java.vendor=Homebrew
+os=Mac OS X aarch64
+custom_seed=2026
+runs=20

@@ -1,0 +1,7 @@
+graph,file,kind,n,E,components,r,seed,V_LCC,E_LCC,max_degree,min_degree,avg_degree,leaves,leaf_bound,lower_bound,h3_single_sweep,h4_construction_only,h4_big_budget
+DSJC500-5,data/online/DSJC500-5.edges,online,500,62624,1,,,500,62624,286,220,250.496000,0,1,1,2,1,1
+Euroroad,data/online/inf-euroroad.edges,online,1174,1417,26,,,1039,1305,10,1,2.512031,127,64,86,238,137,133
+inf-power,data/online/inf-power.edges,online,4941,6594,1,,,4941,6594,19,1,2.669095,1226,661,855,1808,1120,1089
+geo600_A,data/generated/geo600_A.edges,generated,600,1463,13,0.0524805814,3,546,1375,12,1,5.036630,19,10,11,95,31,16
+geo600_B,data/generated/geo600_B.edges,generated,600,1561,16,0.0524805814,101,524,1419,13,1,5.416031,17,9,9,90,26,13
+geo600_C,data/generated/geo600_C.edges,generated,600,1348,31,0.0497184456,201,430,1065,11,1,4.953488,14,7,9,74,24,15

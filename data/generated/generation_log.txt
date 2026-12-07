@@ -1,0 +1,157 @@
+geo600_A: target 0.90*n <= |V_LCC| <= 0.95*n  (n=600)
+    seed=1 iter= 1 r=0.707107 |V_LCC|=600
+    seed=1 iter= 2 r=0.353553 |V_LCC|=600
+    seed=1 iter= 3 r=0.176777 |V_LCC|=600
+    seed=1 iter= 4 r=0.088388 |V_LCC|=600
+    seed=1 iter= 5 r=0.044194 |V_LCC|=156
+    seed=1 iter= 6 r=0.066291 |V_LCC|=600
+    seed=1 iter= 7 r=0.055243 |V_LCC|=336
+    seed=1 iter= 8 r=0.060767 |V_LCC|=594
+    seed=1 iter= 9 r=0.058005 |V_LCC|=572
+    seed=1 iter=10 r=0.056624 |V_LCC|=336
+    seed=1 iter=11 r=0.057314 |V_LCC|=336
+    seed=1 iter=12 r=0.057660 |V_LCC|=572
+    seed=1 iter=13 r=0.057487 |V_LCC|=572
+    seed=1 iter=14 r=0.057401 |V_LCC|=572
+    seed=1 iter=15 r=0.057357 |V_LCC|=572
+    seed=1 iter=16 r=0.057336 |V_LCC|=572
+    seed=1 iter=17 r=0.057325 |V_LCC|=572
+    seed=1 iter=18 r=0.057320 |V_LCC|=336
+    seed=1 iter=19 r=0.057322 |V_LCC|=572
+    seed=1 iter=20 r=0.057321 |V_LCC|=572
+    seed=1 iter=21 r=0.057320 |V_LCC|=572
+    seed=1 iter=22 r=0.057320 |V_LCC|=336
+    seed=1 iter=23 r=0.057320 |V_LCC|=336
+    seed=1 iter=24 r=0.057320 |V_LCC|=572
+    seed=1 iter=25 r=0.057320 |V_LCC|=572
+    seed=1 iter=26 r=0.057320 |V_LCC|=572
+    seed=1 iter=27 r=0.057320 |V_LCC|=572
+    seed=1 iter=28 r=0.057320 |V_LCC|=572
+    seed=1 iter=29 r=0.057320 |V_LCC|=572
+    seed=1 iter=30 r=0.057320 |V_LCC|=572
+    seed=1 iter=31 r=0.057320 |V_LCC|=336
+    seed=1 iter=32 r=0.057320 |V_LCC|=336
+    seed=1 iter=33 r=0.057320 |V_LCC|=336
+    seed=1 iter=34 r=0.057320 |V_LCC|=572
+    seed=1 iter=35 r=0.057320 |V_LCC|=572
+    seed=1 iter=36 r=0.057320 |V_LCC|=572
+    seed=1 iter=37 r=0.057320 |V_LCC|=336
+    seed=1 iter=38 r=0.057320 |V_LCC|=336
+    seed=1 iter=39 r=0.057320 |V_LCC|=572
+    seed=1 iter=40 r=0.057320 |V_LCC|=336
+    seed=1 iter=41 r=0.057320 |V_LCC|=336
+    seed=1 iter=42 r=0.057320 |V_LCC|=336
+    seed=1 iter=43 r=0.057320 |V_LCC|=572
+    seed=1 iter=44 r=0.057320 |V_LCC|=572
+    seed=1 iter=45 r=0.057320 |V_LCC|=336
+    seed=1 iter=46 r=0.057320 |V_LCC|=336
+    seed=1 iter=47 r=0.057320 |V_LCC|=336
+    seed=1 iter=48 r=0.057320 |V_LCC|=336
+    seed=1 iter=49 r=0.057320 |V_LCC|=572
+    seed=1 iter=50 r=0.057320 |V_LCC|=336
+    seed=1 iter=51 r=0.057320 |V_LCC|=336
+    seed=1 iter=52 r=0.057320 |V_LCC|=572
+    seed=1 iter=53 r=0.057320 |V_LCC|=572
+    seed=1 iter=54 r=0.057320 |V_LCC|=336
+    seed=1 iter=55 r=0.057320 |V_LCC|=572
+    seed=1 iter=56 r=0.057320 |V_LCC|=336
+    seed=1 iter=57 r=0.057320 |V_LCC|=572
+    seed=1 iter=58 r=0.057320 |V_LCC|=336
+    seed=1 iter=59 r=0.057320 |V_LCC|=336
+    seed=1 iter=60 r=0.057320 |V_LCC|=336
+  seed 1: window stepped over, trying next seed
+    seed=2 iter= 1 r=0.707107 |V_LCC|=600
+    seed=2 iter= 2 r=0.353553 |V_LCC|=600
+    seed=2 iter= 3 r=0.176777 |V_LCC|=600
+    seed=2 iter= 4 r=0.088388 |V_LCC|=600
+    seed=2 iter= 5 r=0.044194 |V_LCC|=91
+    seed=2 iter= 6 r=0.066291 |V_LCC|=593
+    seed=2 iter= 7 r=0.055243 |V_LCC|=528
+    seed=2 iter= 8 r=0.060767 |V_LCC|=588
+    seed=2 iter= 9 r=0.058005 |V_LCC|=573
+    seed=2 iter=10 r=0.056624 |V_LCC|=535
+    seed=2 iter=11 r=0.057314 |V_LCC|=573
+    seed=2 iter=12 r=0.056969 |V_LCC|=535
+    seed=2 iter=13 r=0.057142 |V_LCC|=535
+    seed=2 iter=14 r=0.057228 |V_LCC|=535
+    seed=2 iter=15 r=0.057271 |V_LCC|=573
+    seed=2 iter=16 r=0.057250 |V_LCC|=535
+    seed=2 iter=17 r=0.057260 |V_LCC|=535
+    seed=2 iter=18 r=0.057266 |V_LCC|=535
+    seed=2 iter=19 r=0.057268 |V_LCC|=535
+    seed=2 iter=20 r=0.057270 |V_LCC|=573
+    seed=2 iter=21 r=0.057269 |V_LCC|=535
+    seed=2 iter=22 r=0.057269 |V_LCC|=573
+    seed=2 iter=23 r=0.057269 |V_LCC|=535
+    seed=2 iter=24 r=0.057269 |V_LCC|=573
+    seed=2 iter=25 r=0.057269 |V_LCC|=573
+    seed=2 iter=26 r=0.057269 |V_LCC|=535
+    seed=2 iter=27 r=0.057269 |V_LCC|=573
+    seed=2 iter=28 r=0.057269 |V_LCC|=535
+    seed=2 iter=29 r=0.057269 |V_LCC|=535
+    seed=2 iter=30 r=0.057269 |V_LCC|=535
+    seed=2 iter=31 r=0.057269 |V_LCC|=573
+    seed=2 iter=32 r=0.057269 |V_LCC|=535
+    seed=2 iter=33 r=0.057269 |V_LCC|=573
+    seed=2 iter=34 r=0.057269 |V_LCC|=535
+    seed=2 iter=35 r=0.057269 |V_LCC|=573
+    seed=2 iter=36 r=0.057269 |V_LCC|=573
+    seed=2 iter=37 r=0.057269 |V_LCC|=573
+    seed=2 iter=38 r=0.057269 |V_LCC|=573
+    seed=2 iter=39 r=0.057269 |V_LCC|=535
+    seed=2 iter=40 r=0.057269 |V_LCC|=535
+    seed=2 iter=41 r=0.057269 |V_LCC|=573
+    seed=2 iter=42 r=0.057269 |V_LCC|=573
+    seed=2 iter=43 r=0.057269 |V_LCC|=573
+    seed=2 iter=44 r=0.057269 |V_LCC|=573
+    seed=2 iter=45 r=0.057269 |V_LCC|=573
+    seed=2 iter=46 r=0.057269 |V_LCC|=573
+    seed=2 iter=47 r=0.057269 |V_LCC|=573
+    seed=2 iter=48 r=0.057269 |V_LCC|=535
+    seed=2 iter=49 r=0.057269 |V_LCC|=573
+    seed=2 iter=50 r=0.057269 |V_LCC|=573
+    seed=2 iter=51 r=0.057269 |V_LCC|=573
+    seed=2 iter=52 r=0.057269 |V_LCC|=535
+    seed=2 iter=53 r=0.057269 |V_LCC|=535
+    seed=2 iter=54 r=0.057269 |V_LCC|=573
+    seed=2 iter=55 r=0.057269 |V_LCC|=573
+    seed=2 iter=56 r=0.057269 |V_LCC|=573
+    seed=2 iter=57 r=0.057269 |V_LCC|=573
+    seed=2 iter=58 r=0.057269 |V_LCC|=535
+    seed=2 iter=59 r=0.057269 |V_LCC|=573
+    seed=2 iter=60 r=0.057269 |V_LCC|=573
+  seed 2: window stepped over, trying next seed
+    seed=3 iter= 1 r=0.707107 |V_LCC|=600
+    seed=3 iter= 2 r=0.353553 |V_LCC|=600
+    seed=3 iter= 3 r=0.176777 |V_LCC|=600
+    seed=3 iter= 4 r=0.088388 |V_LCC|=600
+    seed=3 iter= 5 r=0.044194 |V_LCC|=155
+    seed=3 iter= 6 r=0.066291 |V_LCC|=600
+    seed=3 iter= 7 r=0.055243 |V_LCC|=582
+    seed=3 iter= 8 r=0.049718 |V_LCC|=471
+    seed=3 iter= 9 r=0.052481 |V_LCC|=546
+  -> FOUND seed=3 r=0.052481 |V|=600 |E|=1463 |V_LCC|=546 (0.910 n) after 9 iterations
+  written data/generated/geo600_A.edges
+geo600_B: target 0.80*n <= |V_LCC| <= 0.89*n  (n=600)
+    seed=101 iter= 1 r=0.707107 |V_LCC|=600
+    seed=101 iter= 2 r=0.353553 |V_LCC|=600
+    seed=101 iter= 3 r=0.176777 |V_LCC|=600
+    seed=101 iter= 4 r=0.088388 |V_LCC|=600
+    seed=101 iter= 5 r=0.044194 |V_LCC|=187
+    seed=101 iter= 6 r=0.066291 |V_LCC|=597
+    seed=101 iter= 7 r=0.055243 |V_LCC|=539
+    seed=101 iter= 8 r=0.049718 |V_LCC|=391
+    seed=101 iter= 9 r=0.052481 |V_LCC|=524
+  -> FOUND seed=101 r=0.052481 |V|=600 |E|=1561 |V_LCC|=524 (0.873 n) after 9 iterations
+  written data/generated/geo600_B.edges
+geo600_C: target 0.70*n <= |V_LCC| <= 0.79*n  (n=600)
+    seed=201 iter= 1 r=0.707107 |V_LCC|=600
+    seed=201 iter= 2 r=0.353553 |V_LCC|=600
+    seed=201 iter= 3 r=0.176777 |V_LCC|=600
+    seed=201 iter= 4 r=0.088388 |V_LCC|=600
+    seed=201 iter= 5 r=0.044194 |V_LCC|=96
+    seed=201 iter= 6 r=0.066291 |V_LCC|=598
+    seed=201 iter= 7 r=0.055243 |V_LCC|=516
+    seed=201 iter= 8 r=0.049718 |V_LCC|=430
+  -> FOUND seed=201 r=0.049718 |V|=600 |E|=1348 |V_LCC|=430 (0.717 n) after 8 iterations
+  written data/generated/geo600_C.edges

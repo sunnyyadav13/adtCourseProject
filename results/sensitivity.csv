@@ -1,0 +1,25 @@
+graph,algorithm,runs,min,mean,stdev,max
+DSJC500-5,DFS heuristic,20,1,1.9500,0.2236,2
+DSJC500-5,Greedy Extension heuristic,20,1,1.7000,0.4702,2
+DSJC500-5,Modified Dijkstra heuristic,20,1,1.0000,0.0000,1
+DSJC500-5,Custom heuristic,20,1,1.0000,0.0000,1
+Euroroad,DFS heuristic,20,233,238.0500,3.6343,244
+Euroroad,Greedy Extension heuristic,20,209,213.7500,2.7121,220
+Euroroad,Modified Dijkstra heuristic,20,210,216.1000,3.3230,222
+Euroroad,Custom heuristic,20,133,133.0000,0.0000,133
+inf-power,DFS heuristic,20,1810,1819.6000,5.5763,1831
+inf-power,Greedy Extension heuristic,20,1483,1504.5500,8.2045,1514
+inf-power,Modified Dijkstra heuristic,20,1620,1637.5000,7.0150,1647
+inf-power,Custom heuristic,20,1089,1089.1000,0.3078,1090
+geo600_A,DFS heuristic,20,83,86.5000,1.6059,91
+geo600_A,Greedy Extension heuristic,20,66,71.3000,2.4083,75
+geo600_A,Modified Dijkstra heuristic,20,80,83.3000,2.0545,87
+geo600_A,Custom heuristic,20,16,16.0000,0.0000,16
+geo600_B,DFS heuristic,20,82,86.1000,2.7701,89
+geo600_B,Greedy Extension heuristic,20,68,70.2000,1.4726,72
+geo600_B,Modified Dijkstra heuristic,20,72,77.4500,3.0517,82
+geo600_B,Custom heuristic,20,13,13.6500,0.4894,14
+geo600_C,DFS heuristic,20,66,68.5000,1.2773,70
+geo600_C,Greedy Extension heuristic,20,50,55.4500,2.0125,59
+geo600_C,Modified Dijkstra heuristic,20,60,67.1500,2.8149,71
+geo600_C,Custom heuristic,20,15,15.0000,0.0000,15

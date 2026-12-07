@@ -1,0 +1,7 @@
+500 largest components of random graphs with up to 12 vertices (seed 7)
+method                          valid   = opt   % opt  mean |diff|
+DFS heuristic                     500     285   57.0%        0.566
+Greedy Extension heuristic        500     415   83.0%        0.200
+Modified Dijkstra heuristic       500     373   74.6%        0.322
+Custom heuristic                  500     500  100.0%        0.000
+lower bound                       500     495   99.0%        0.010
